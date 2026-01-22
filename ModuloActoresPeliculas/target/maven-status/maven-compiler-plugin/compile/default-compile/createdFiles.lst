@@ -1,0 +1,10 @@
+org/example/Main.class
+org/example/model/Peliculas.class
+org/example/model/Actores.class
+org/example/service/PeliculasService.class
+org/example/controller/RestActores.class
+org/example/controller/RestPeliculas.class
+org/example/config/OpenApiConfig.class
+org/example/service/ActoresService.class
+org/example/repository/ActoresRepository.class
+org/example/repository/PeliculasRepository.class

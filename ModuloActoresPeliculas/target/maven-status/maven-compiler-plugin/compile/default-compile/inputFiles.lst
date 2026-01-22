@@ -1,0 +1,10 @@
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/Main.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/config/OpenApiConfig.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/controller/RestActores.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/controller/RestPeliculas.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/model/Actores.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/model/Peliculas.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/repository/ActoresRepository.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/repository/PeliculasRepository.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/service/ActoresService.java
+/home/dam/Escritorio/AD/TareaMongo3/ModuloActoresPeliculas/src/main/java/org/example/service/PeliculasService.java
