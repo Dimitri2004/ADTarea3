@@ -1,0 +1,1 @@
+En caso de error teniendo dos microservicios, reeplazar el <packaging>pom<packaging> por jar
